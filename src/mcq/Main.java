@@ -14,8 +14,14 @@ public class Main {
     public static void main(String[] args) throws FileNotFoundException {
         Scanner scanner = new Scanner(System.in); // Create a Scanner for user input
 
-        System.out.print("Enter your name: ");
-        String userName = scanner.nextLine(); // Read user's name
+        String userName = "";
+        while (userName.isEmpty()) {
+            System.out.print("Enter your name: ");
+            userName = scanner.nextLine().trim(); // Read user's name
+            if (userName.isEmpty()) {
+                System.out.println("Name cannot be empty.");
+            }
+        }
 
         // Retrieve available quiz files from the "data" folder
         File folder = new File("data/");
