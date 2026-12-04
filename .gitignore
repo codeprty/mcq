@@ -1,0 +1,21 @@
+# Compiled output (Eclipse rebuilds this automatically)
+/bin/
+*.class
+
+# Eclipse workspace/tool files
+.metadata/
+.recommenders/
+*.launch
+
+# IntelliJ
+.idea/
+*.iml
+/out/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and JVM crash dumps
+*.log
+hs_err_pid*
