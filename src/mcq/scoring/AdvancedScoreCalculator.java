@@ -2,7 +2,7 @@ package mcq.scoring;
 
 // Extended ScoreCalculator with additional feedback
 public class AdvancedScoreCalculator extends ScoreCalculator {
-    
+
     // Initializes AdvancedScoreCalculator with total number of questions
     public AdvancedScoreCalculator(int totalQuestions) {
         super(totalQuestions);
@@ -13,7 +13,7 @@ public class AdvancedScoreCalculator extends ScoreCalculator {
     public void displayScore(String userName) {
         super.displayScore(userName); // Calls the base class method to display score
 
-        int percentage = (correctAnswers * 100) / totalQuestions; // Calculate score percentage
+        int percentage = getPercentage(); // Same rounded percentage as the score line
 
         // Provide feedback based on performance
         if (percentage >= 90) {
