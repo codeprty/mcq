@@ -1,5 +1,6 @@
 package mcq.model;
 
+import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
 
@@ -37,11 +38,11 @@ public class Question {
 
     // Retrieves the formatted correct answers for display.
     public String getFormattedCorrectAnswers() {
-        StringBuilder correctText = new StringBuilder();
+        List<String> formatted = new ArrayList<>();
         for (String answer : correctAnswers) {
-            correctText.append(answer).append(". ").append(getOptionText(answer)).append(" ");
+            formatted.add(answer + ". " + getOptionText(answer));
         }
-        return correctText.toString().trim(); // Remove any trailing spaces
+        return String.join(" or ", formatted);
     }
 
     // Retrieves the answer option text based on a given letter choice.
