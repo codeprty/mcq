@@ -1,7 +1,12 @@
-package mcq;
+package mcq.io;
 
 import java.io.File;
-import java.util.*;
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.List;
+import java.util.Scanner;
+
+import mcq.model.Question;
 
 public class CSVReader {
 	 // Reads a CSV file and returns a list of questions.

@@ -1,7 +1,7 @@
-package mcq;
+package mcq.model;
 
-import java.util.List;
 import java.util.Arrays;
+import java.util.List;
 
 // Represents a multiple-choice question with multiple possible correct answers.
 public class Question {

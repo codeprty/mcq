@@ -1,4 +1,4 @@
-package mcq;
+package mcq.scoring;
 
 // Manages score calculation and displays the final result
 public class ScoreCalculator {

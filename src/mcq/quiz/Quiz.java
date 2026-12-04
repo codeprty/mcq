@@ -1,7 +1,11 @@
-package mcq;
+package mcq.quiz;
 
 import java.util.List;
 import java.util.Scanner;
+
+import mcq.model.Question;
+import mcq.scoring.AdvancedScoreCalculator;
+import mcq.scoring.ScoreCalculator;
 
 // Base class for different quiz types
 public abstract class Quiz {

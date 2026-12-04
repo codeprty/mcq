@@ -1,4 +1,4 @@
-package mcq;
+package mcq.scoring;
 
 // Extended ScoreCalculator with additional feedback
 public class AdvancedScoreCalculator extends ScoreCalculator {
