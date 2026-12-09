@@ -1,12 +1,12 @@
 # MCQ System
 
-> **Course project:** This application was built as an assignment for a *Programming Foundation* course. It is a prototype for learning purposes and is not intended for commercial use or production deployment.
+> **Course project:** This application was built as part of the *Programming Foundation* course. It is a prototype for learning purposes and is not intended for commercial use or production deployment.
 
 A command-line Multiple Choice Question (MCQ) system that loads quiz topics from CSV files, marks answers instantly and shows a final score. Built with Java and tested with JUnit 5.
 
 ## About the Project
 
-The MCQ System was built for the education sector as a way to assess subject knowledge. Lecturers write questions in a spreadsheet and export them as CSV files; each file becomes a quiz topic such as *HTML Basics* or *Java Basics*. The brief was to design, implement and test a simple, efficient application using classes and methods in Java.
+The MCQ system was built for the education sector as a way to assess subject knowledge. Lecturers write questions in a spreadsheet and export them as CSV files; each file becomes a quiz topic such as *HTML Basics* or *Java Basics*. The brief was to design, implement and test a simple, efficient application using classes and methods in Java.
 
 ```
 Enter your name: John
@@ -53,7 +53,7 @@ Excellent performance!
 ## Sustainable Design Approach
 
 - No frameworks or external libraries; only the Java standard library is used (JUnit is for testing only)
-- only the chosen quiz file is loaded into memory
+- Only the chosen quiz file is loaded into memory
 - Quiz content lives in CSV files, so topics can be added or changed without touching the code
 - Small, single-purpose classes and automated tests keep the project easy to maintain and reuse
 
@@ -94,9 +94,9 @@ mcq/
 You need Java 17 or later.
 
 1. Clone the repository:
-   ```
+```
    git clone https://github.com/codeprty/mcq.git
-   ```
+```
 2. In Eclipse, choose **File → Import → Existing Projects into Workspace** and select the `mcq` folder.
 3. Right-click `Main.java` and choose **Run As → Java Application**.
 
@@ -139,4 +139,4 @@ See the [technical documentation](docs/technical-documentation.md) for the class
 ## Author
 
 **Voon**
-[GitHub](https://github.com/codeprty)
+[Github](https://github.com/codeprty)
